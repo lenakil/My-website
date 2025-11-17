@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Зворотній зв'язок</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1 align="center">DreamHome</h1>
+        <p align="center">Створюємо затишок в кожному домі</p>
+    </header> 
+
+    <nav align="center">
+        <a href="index.html">Головна</a>
+        <a href="login_form.html">Вхід</a>
+        <a href="registration_form.html">Реєстрація</a>
+        <a href="feedback.html">Зворотній зв’язок</a>
+    </nav>
+    
+    <main>
+        <form action="#" method="post" target="_self" enctype="multipart/form-data">
+
+            <label for="fname">Ім’я:</label>
+            <input type="text" id="fname" name="fname" required>
+
+            <label for="lname">Прізвище:</label>
+            <input type="text" id="lname" name="lname" required>
+
+            <label for="email">Електронна пошта:</label>
+            <input type="email" id="email" name="email" required>
+
+            <label for="phone">Номер телефону:</label>
+            <input type="tel" id="phone" name="phone" placeholder="+380XXXXXXXXX" required>
+
+            <label for="message">Текст повідомлення:</label>
+            <textarea id="message" name="message" rows="5" cols="40" required></textarea>
+
+            <label for="type">Тип повідомлення:</label>
+            <select id="type" name="type" required>
+                <option value="question">Питання</option>
+                <option value="wish">Побажання</option>
+                <option value="complaint">Скарга</option>
+                <option value="other">Інше</option>
+            </select>
+
+            <fieldset>
+                <legend>Оберіть спосіб зворотного зв’язку:</legend>
+
+                <label>
+                    <input type="radio" name="feedback_method" value="phone" required>
+                    Телефон
+                </label>
+
+                <label>
+                    <input type="radio" name="feedback_method" value="email">
+                    Електронна пошта
+                </label>
+            </fieldset>
+
+            <label for="file">Додати зображення (опційно):</label>
+            <input type="file" id="file" name="file" accept="image/*">
+
+            <button type="submit">Відправити</button>
+        </form>
+    </main>
+    
+    <footer>
+        <p align="center">&copy; 2025 DreamHome | Усі права захищені</p>
+    </footer>
+</body>
+</html>
